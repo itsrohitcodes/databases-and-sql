@@ -2,7 +2,7 @@
 
 
 -- Write your query here
-SELECT movie_name, genre_name, rating
+SELECT m.movie_name, g.genre_name, g.rating
     FROM movies as m
     INNER JOIN genres as g
     ON m.genre_id = g.genre_id
