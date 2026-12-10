@@ -2,7 +2,7 @@
 
 
 -- Write your query here
-SELECT book_name, publisher_name, price
+SELECT b.book_name, p.publisher_name, b.price
     FROM books as b
     INNER JOIN publishers as p
     ON b.publisher_id = p.publisher_id;
