@@ -2,7 +2,7 @@
 
 
 -- Write your query here
-SELECT order_id, customer_name, order_amount
+SELECT o.order_id, c.customer_name, o.order_amount
     FROM orders as o
     INNER JOIN customers as c
     ON o.customer_id = c.customer_id
