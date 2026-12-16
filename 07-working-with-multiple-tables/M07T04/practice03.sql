@@ -1,0 +1,13 @@
+-- Generate a Summary Using Multiple Tables
+
+
+-- Write your query here
+SELECT c.customer_name, SUM(i.quantity) as total_quantity
+    FROM customers as c
+    INNER JOIN orders as o
+    ON c.customer_id = o.customer_id
+    INNER JOIN order items as i
+    ON o.order_id = i.order_id
+    INNER JOIN products as p
+    ON i.product_id = p.product_id
+    GROUP BY c. customer_name;
