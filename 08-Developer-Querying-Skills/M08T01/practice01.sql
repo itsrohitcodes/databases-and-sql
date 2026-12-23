@@ -1,0 +1,7 @@
+-- Find Employees Earning Above Average
+
+
+-- Write your query here
+SELECT employee_name, salary
+    FROM employees
+    WHERE salary > (SELECT AVG(salary) FROM employees);
